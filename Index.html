@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Akshay Raikar — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0f1c; --card:#111a2e; --muted:#a8b3cf; --accent:#f6b94d;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:linear-gradient(180deg,#050a15 0%, #0a0f1c 100%);
+    color:#eaf0ff; line-height:1.6;
+  }
+  .wrap{max-width:1200px;margin:auto;padding:20px;
+        display:grid;grid-template-columns:300px 1fr;gap:24px;}
+  .card{
+    background:var(--card);padding:20px;border-radius:14px;
+    border:1px solid rgba(255,255,255,0.06);box-shadow:0 4px 20px rgba(0,0,0,0.4)
+  }
+  h1,h2,h3,h4{margin:0}
+  a{color:var(--accent);text-decoration:none}
+  /* Sidebar */
+  .profile{display:flex;align-items:center;gap:14px}
+  .avatar{width:75px;height:75px;border-radius:14px;
+    background:linear-gradient(135deg,var(--accent),#ffe8b3);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:26px;color:#111}
+  .sub{color:var(--muted);font-size:14px}
+  .section-title{margin-top:20px;font-weight:700;font-size:14px;color:#fff;letter-spacing:0.5px}
+  .chip{display:inline-block;padding:6px 10px;background:rgba(255,255,255,0.05);
+    border-radius:10px;font-size:13px;margin:3px}
+  .contact{margin-top:10px;display:grid;gap:8px;font-size:14px}
+  /* Main */
+  main{padding:20px;background:var(--card);border-radius:14px}
+  header.hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+  .intro h2{font-size:24px;margin-bottom:6px}
+  .intro p{color:var(--muted);font-size:15px}
+  .cta{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{background:linear-gradient(90deg,var(--accent),#ffd77e);
+    color:#111;padding:10px 16px;border-radius:8px;font-weight:600;
+    border:none;cursor:pointer;transition:0.2s}
+  .btn:hover{opacity:0.9;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:16px;margin-top:16px}
+  .project{background:rgba(255,255,255,0.04);padding:14px;border-radius:12px;transition:0.2s}
+  .project:hover{transform:translateY(-3px);background:rgba(255,255,255,0.06)}
+  .meta{color:var(--muted);font-size:13px;margin-top:4px}
+  footer{text-align:center;font-size:13px;color:var(--muted);margin-top:20px}
+  @media(max-width:900px){.wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Sidebar -->
+  <aside class="card">
+    <div class="profile">
+      <div class="avatar">AR</div>
+      <div>
+        <h1>Akshay Raikar</h1>
+        <div class="sub">Software Engineer</div>
+        <div class="chip">Pune, India</div>
+      </div>
+    </div>
+    <div class="section-title">Contact</div>
+    <div class="contact">
+      <a href="mailto:akshayraikar.001@gmail.com">✉ akshayraikar.001@gmail.com</a>
+      <a href="tel:+917038634964">📞 +91 70386 34964</a>
+      <a href="https://github.com/AKKIRAIKAR1" target="_blank">💻 GitHub</a>
+      <a href="https://www.linkedin.com/in/akshay-raikar-21533b22b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">🔗 LinkedIn</a>
+    </div>
+    <div class="section-title">Tech Stack</div>
+    <div class="chip">Python</div><div class="chip">JavaScript</div>
+    <div class="chip">ReactJS</div><div class="chip">Django</div>
+    <div class="chip">MySQL</div><div class="chip">PHP</div>
+    <div class="section-title">Certificates</div>
+    <div class="sub">AI - Infosys (2025)<br>Python - LinkedIn (2023)<br>MySQL - LinkedIn (2023)</div>
+  </aside>
+
+  <!-- Main -->
+  <main>
+    <header class="hero">
+      <div class="intro">
+        <h2>Hi — I'm Akshay 👋</h2>
+        <p>A motivated developer building clean, scalable frontends and applying ML to solve real-world problems. Passionate about modern tech & teamwork.</p>
+        <div class="cta">
+          <a class="btn ghost" href="https://github.com/AKKIRAIKAR1" target="_blank">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/akshay-raikar-21533b22b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">Highlighted Projects</div>
+      <div class="grid">
+        <div class="project">
+          <h3>Capital Blue</h3>
+          <div class="meta">Stock prediction platform with ML & live APIs</div>
+        </div>
+        <div class="project">
+          <h3>Fixyfy</h3>
+          <div class="meta">Service marketplace with responsive UI & database</div>
+        </div>
+        <div class="project">
+          <h3>Lead Management</h3>
+          <div class="meta">Custom CRM with PHP & PostgreSQL</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Experience</div>
+      <div class="project">
+        <strong>Quadron ISolutions (2022–2023)</strong><br>
+        <div class="meta">Back Office — 98% accuracy in reconciliations, 97.5% issue resolution</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Education</div>
+      <div class="project">🎓 MCA — Modern College of Engineering, Pune (2024–2026)</div>
+      <div class="project">🎓 B.Sc Computer Science — Pune University (2021–2024, CGPA 8.25)</div>
+    </section>
+
+    <footer>© 2025 Akshay Raikar — Premium Responsive Portfolio</footer>
+  </main>
+</div>
+</body>
+</html>
